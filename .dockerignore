@@ -1,0 +1,55 @@
+.git
+.gitignore
+
+# Python bytecode and caches
+**/__pycache__/
+**/*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv
+venv
+ENV
+env
+.python-version
+
+# Build artifacts
+build
+dist
+.eggs
+*.egg-info
+wheelhouse
+
+# Test and coverage artifacts
+.tox
+.nox
+.pytest_cache
+.coverage
+.coverage.*
+htmlcov
+.mypy_cache
+.pytype
+.pyright
+.cache
+
+# IDE/editor config
+.idea
+.vscode
+*.swp
+*.swo
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs and local env files
+*.log
+.env
+.env.*
+!.env.example
+
+# Documentation and dev-only assets
+promt
+
+# Compose file is not required inside image
+docker-compose.yml

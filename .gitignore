@@ -1,0 +1,78 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+.eggs/
+*.egg-info/
+*.egg
+wheelhouse/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache/
+pytestdebug.log
+.pytest_cache/
+coverage.xml
+.coverage.xml
+*.cover
+*.py,cover
+
+# Type checkers
+.mypy_cache/
+.dmypy.json
+.dmypy.json
+.pytype/
+.pyright/
+
+# Cython debug symbols
+cython_debug/
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+.python-version
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local environment files (keep example files)
+.env
+.env.*
+!.env.example
+
+# Databases
+*.sqlite3
+
+# Docker compose overrides (local only)
+docker-compose.override.yml
+
+# Project specific
+litestar_template.egg-info/
+# Do NOT ignore migrations/; they are part of the repo
