@@ -1,5 +1,7 @@
 # Шаблон сервиса на Litestar: архитектура, библиотеки и запуск
 
+## litestar-service-template
+
 Проект — это модульный шаблон backend‑сервиса на Litestar с:
 - HTTP API и валидацией через msgspec
 - БД PostgreSQL (SQLAlchemy Async)

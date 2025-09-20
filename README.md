@@ -1,5 +1,7 @@
 # Service Template on Litestar: architecture, libraries and launch
 
+## litestar-service-template
+
 Project — this is a modular backend-service template on Litestar with
 - HTTP API and validation via msgspec
 - PostgreSQL DB (SQLAlchemy Async)
